@@ -1,0 +1,8 @@
+n1 = int(input('insira um inteiro: '))
+n2 = int(input('insira outro inteiro: '))
+if (n1 > n2):
+  for i in range(n2,n1+1):
+    print(i)
+else:
+  for i in range(n1,n2+1):
+    print(i)
