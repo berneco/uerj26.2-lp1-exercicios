@@ -1,26 +1,28 @@
 #include <stdio.h>
 
 int main(void) {
-    short temps[50]; short acima = 0;
-    short index = 0, soma = 0;
+    signed char temps[50];
+    int temp;
+    int index = 0, soma = 0, acima = 0;
+
     while (index < 50) {
-        printf("insira a %dª temperatura:\n",index+1);
-        scanf("%hd",&temps[index]);
-        while (temps[index] > 100 || temps[index] < -100) {
-            printf("tente novamente:\n");
-            scanf("%hd",&temps[index]);
+        printf("insira a %dª temperatura:\n", index + 1); scanf("%d", &temp);
+        while (temp > 100 || temp < -100) {
+            printf("tente novamente:\n"); scanf("%d", &temp);
         }
+        temps[index] = temp;
         soma = soma + temps[index];
         index = index + 1;
     }
-    short media = soma/50;
+    float media = soma / 50.0;
     index = 0;
     while (index < 50) {
         if (temps[index] > media) {
-            acima = acima+1;
+            acima = acima + 1;
         }
         index = index + 1;
     }
-    printf("a média das temperaturas é %d\ne %d dessas temperaturas estão acima da média",media,acima);
+    printf("a média das temperaturas é %.2f\n", media);
+    printf("e %d dessas temperaturas estão acima da média\n", acima);
     return 0;
 }
