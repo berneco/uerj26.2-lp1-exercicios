@@ -20,7 +20,7 @@ int todos_os_primos(int m){
 
 int main(void){
     int max;
-    printf("insert max integer: ");
+    printf("insira inteiro maximo: ");
     scanf("%d",&max);
     todos_os_primos(max);
     return 0;
