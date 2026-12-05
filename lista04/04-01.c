@@ -12,7 +12,7 @@ int eh_primo(int n){
 
 int main(void){
     int max;
-    printf("insert max integer: ");
+    printf("insira inteiro: ");
     scanf("%d",&max);
     printf("%d\n",eh_primo(max));
     return 0;
